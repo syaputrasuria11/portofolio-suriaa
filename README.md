@@ -46,7 +46,18 @@ Warna utama ada di variabel CSS paling atas `styles.css`:
 
 ## Deploy
 
-Folder ini bisa langsung diunggah ke GitHub Pages, Netlify, Vercel, atau hosting statis lain. Pastikan ketiga file (`index.html`, `styles.css`, `script.js`) berada dalam satu folder.
+Folder ini bisa langsung diunggah ke GitHub Pages, Netlify, Vercel, atau hosting statis lain. Pastikan file `index.html`, `styles.css`, `script.js`, dan folder `assets/` berada dalam repository. `.nojekyll` sudah disertakan agar GitHub Pages tidak memproses situs dengan Jekyll.
+
+### Publish publik ke GitHub Pages
+
+1. Buat repository **public** bernama `portfolio-suria` di GitHub (jangan centang "Add a README file").
+2. Push repository ini ke branch `main`.
+3. GitHub → **Settings → Pages → Build and deployment**.
+4. Pilih **Deploy from a branch**, lalu **Branch: main** dan **Folder: / (root)**, klik **Save**.
+5. Tunggu 1–2 menit. Link shareable-nya:
+   `https://USERNAME.github.io/portfolio-suria/`
+
+Ganti `USERNAME` dengan username GitHub Anda.
 
 ## Catatan
 
