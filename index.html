@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio Suria Syaputra Margolang — Web Developer. Membangun pengalaman digital yang cepat, elegan, dan berkesan." />
+  <meta name="theme-color" content="#080a14" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='white'/%3E%3Ctext x='32' y='47' text-anchor='middle' font-family='Arial' font-size='40' font-weight='900' fill='%23070912'%3ES%3C/text%3E%3C/svg%3E" />
+  <title>Suria Syaputra Margolang — Web Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Unbounded:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- SVG icon sprite -->
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12" rx="1"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 12 10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></symbol>
+    <symbol id="i-smartphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="m8.21 13.21-1.21 8.79L12 19l5 3-1.21-8.79"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+  </svg>
+
+  <div class="page-bg" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="noise"></div>
+  </div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark"><span class="brand-s">S</span></span>
+        <span class="brand-text">Suria Syaputra <span>Margolang</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigasi utama">
+        <a href="#home" class="nav-link active">Beranda</a>
+        <a href="#about" class="nav-link">Tentang</a>
+        <a href="#services" class="nav-link">Layanan</a>
+        <a href="#projects" class="nav-link">Proyek</a>
+        <a href="#experience" class="nav-link">Pengalaman</a>
+        <a href="#contact" class="nav-link">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Mari Ngobrol <svg><use href="#i-arrow-up-right"/></svg></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">
+          <svg class="icon-open"><use href="#i-menu"/></svg>
+          <svg class="icon-close"><use href="#i-x"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="badge" data-reveal>
+            <span class="badge-dot"></span>
+            Tersedia untuk proyek baru
+          </div>
+
+          <h1 class="hero-title" data-reveal>
+            Halo, saya <span class="wave">👋</span><br />
+            <span class="gradient-text">Suria Syaputra</span><br />
+            <span class="outline-text">Margolang.</span>
+          </h1>
+
+          <p class="hero-role" data-reveal>
+            Saya adalah <span class="typed" id="typed">Web Developer</span><span class="caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-desc" data-reveal>
+            Membangun pengalaman digital yang <strong>cepat</strong>, <strong>elegan</strong>, dan
+            <strong>berkesan</strong>. Dari ide pertama hingga produk yang siap dipakai banyak orang.
+          </p>
+
+          <div class="hero-actions" data-reveal>
+            <a href="#projects" class="btn btn-primary">Lihat Proyek Saya <svg><use href="#i-arrow"/></svg></a>
+            <a href="#contact" class="btn btn-ghost"><svg><use href="#i-mail"/></svg> Hubungi Saya</a>
+          </div>
+
+          <div class="hero-socials" data-reveal>
+            <span class="socials-label">Temukan saya di</span>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub"><svg><use href="#i-github"/></svg></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram"><svg><use href="#i-instagram"/></svg></a>
+            <a href="mailto:halo@suriasyaputra.dev" class="social-link" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <div class="visual-ring ring-1"></div>
+          <div class="visual-ring ring-2"></div>
+
+          <div class="profile-card photo-card">
+            <div class="photo-frame">
+              <img class="photo-img" src="assets/foto-suria.jpg" alt="Foto Suria Syaputra Margolang" width="896" height="1200" />
+              <div class="photo-shade"></div>
+              <span class="photo-badge"><svg><use href="#i-pin"/></svg> Riau, Indonesia</span>
+              <div class="photo-caption">
+                <p class="profile-name">Suria Syaputra M.</p>
+                <p class="profile-role">Frontend Developer</p>
+              </div>
+              <a href="#contact" class="photo-cta" aria-label="Hubungi Suria"><svg><use href="#i-arrow-up-right"/></svg></a>
+            </div>
+
+            <div class="profile-card-bottom">
+              <div class="mini-stat"><strong>1+</strong><span>Tahun</span></div>
+              <div class="mini-stat"><strong>6+</strong><span>Proyek</span></div>
+              <div class="mini-stat"><strong>5+</strong><span>Teknologi</span></div>
+            </div>
+          </div>
+
+          <div class="floating-chip chip-a"><svg><use href="#i-zap"/></svg> Fast & Responsive</div>
+        </div>
+      </div>
+
+      <div class="container hero-stats" data-reveal>
+        <div class="stat-item"><span class="stat-icon"><svg><use href="#i-briefcase"/></svg></span><div><strong class="counter" data-target="1">0</strong><span>+ Tahun Pengalaman</span></div></div>
+        <div class="stat-item"><span class="stat-icon"><svg><use href="#i-layers"/></svg></span><div><strong class="counter" data-target="6">0</strong><span>+ Proyek Selesai</span></div></div>
+        <div class="stat-item"><span class="stat-icon"><svg><use href="#i-code"/></svg></span><div><strong class="counter" data-target="5">0</strong><span>+ Teknologi Dikuasai</span></div></div>
+        <div class="stat-item"><span class="stat-icon"><svg><use href="#i-star"/></svg></span><div><strong class="counter" data-target="100">0</strong><span>% Komitmen Kualitas</span></div></div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Gulir ke bawah"><span></span></a>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-line"></span> 01 / Tentang Saya</span>
+          <h2 class="section-title">Lebih dari sekadar <span class="gradient-text">menulis kode.</span></h2>
+          <p class="section-sub">Saya percaya website yang baik bukan hanya terlihat bagus—ia harus terasa cepat, mudah dipakai, dan memberi dampak nyata.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-left" data-reveal>
+            <div class="about-portrait">
+              <img class="about-photo" src="assets/foto-suria.jpg" alt="Foto Suria Syaputra Margolang" width="896" height="1200" />
+              <div class="portrait-tag"><svg><use href="#i-pin"/></svg> Riau, Indonesia</div>
+            </div>
+            <div class="availability-card">
+              <span class="pulse-dot"></span>
+              <div>
+                <strong>Siap bergabung dengan tim Anda</strong>
+                <p>Open untuk freelance &amp; full-time</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-right">
+            <div data-reveal>
+              <h3 class="about-heading">Halo, saya Suria 👋</h3>
+              <p class="about-text">
+                Saya seorang web developer yang jatuh cinta pada detail kecil—mulai dari transisi yang halus,
+                tipografi yang pas, sampai performa yang tetap ringan di perangkat apa pun.
+                Pengalaman saya bermula dari membuat project kecil untuk belajar, lalu berkembang
+                membangun website nyata untuk klien dan komunitas.
+              </p>
+              <p class="about-text">
+                Prinsip saya sederhana: <em>desain yang jujur, kode yang rapi, dan hasil yang bisa dibanggakan.</em>
+                Saya senang berkolaborasi, terbuka terhadap masukan, dan selalu ingin tahu hal baru di dunia teknologi.
+              </p>
+            </div>
+
+            <div class="about-facts" data-reveal>
+              <div class="fact"><svg><use href="#i-pin"/></svg><span><small>Lokasi</small> Riau, Indonesia</span></div>
+              <div class="fact"><svg><use href="#i-mail"/></svg><span><small>Email</small> halo@suriasyaputra.dev</span></div>
+              <div class="fact"><svg><use href="#i-clock"/></svg><span><small>Respons</small> &lt; 24 jam</span></div>
+              <div class="fact"><svg><use href="#i-globe"/></svg><span><small>Bahasa</small> Indonesia &amp; English</span></div>
+            </div>
+
+            <div class="skills-block" data-reveal>
+              <h3 class="skills-title">Keahlian saya</h3>
+              <div class="skill-bars" id="skillBars">
+                <div class="skill" data-level="95"><div class="skill-meta"><span>HTML &amp; CSS</span><em>95%</em></div><div class="skill-track"><span class="skill-fill"></span></div></div>
+                <div class="skill" data-level="90"><div class="skill-meta"><span>JavaScript</span><em>90%</em></div><div class="skill-track"><span class="skill-fill"></span></div></div>
+                <div class="skill" data-level="88"><div class="skill-meta"><span>Tailwind CSS</span><em>88%</em></div><div class="skill-track"><span class="skill-fill"></span></div></div>
+                <div class="skill" data-level="85"><div class="skill-meta"><span>React.js</span><em>85%</em></div><div class="skill-track"><span class="skill-fill"></span></div></div>
+                <div class="skill" data-level="78"><div class="skill-meta"><span>Next.js</span><em>78%</em></div><div class="skill-track"><span class="skill-fill"></span></div></div>
+                <div class="skill" data-level="72"><div class="skill-meta"><span>Node.js</span><em>72%</em></div><div class="skill-track"><span class="skill-fill"></span></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-marquee" data-reveal>
+          <div class="marquee-label">STACK &amp; TOOLS</div>
+          <div class="marquee-viewport">
+            <div class="marquee-track" id="marqueeTrack">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Tailwind</span><span>Node.js</span><span>Git</span><span>Figma</span><span>Vite</span><span>REST API</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-line"></span> 02 / Layanan</span>
+          <h2 class="section-title">Apa yang <span class="gradient-text">bisa saya bantu?</span></h2>
+          <p class="section-sub">Solusi practical untuk kebutuhan digital Anda, dari satu halaman hingga aplikasi yang kompleks.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" data-reveal>
+            <div class="service-icon"><svg><use href="#i-code"/></svg></div>
+            <span class="service-number">01</span>
+            <h3>Web Development</h3>
+            <p>Membangun website responsif dan modern dengan struktur yang rapi, performa cepat, dan mudah dikembangkan.</p>
+            <ul><li>Landing page &amp; company profile</li><li>E-commerce &amp; dashboard</li><li>Frontend React / Next.js</li></ul>
+          </article>
+
+          <article class="service-card featured" data-reveal>
+            <div class="service-icon"><svg><use href="#i-layers"/></svg></div>
+            <span class="service-number">02</span>
+            <h3>UI Implementation</h3>
+            <p>Menerjemahkan desain Figma menjadi antarmuka yang interaktif, konsisten, dan enak digunakan di semua layar.</p>
+            <ul><li>Pixel-perfect implementation</li><li>Animasi &amp; micro-interaction</li><li>Design system &amp; komponen</li></ul>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-icon"><svg><use href="#i-zap"/></svg></div>
+            <span class="service-number">03</span>
+            <h3>Performance &amp; SEO</h3>
+            <p>Membuat website lebih ringan dan ramah mesin pencari, agar pengunjung betah dan konten mudah ditemukan.</p>
+            <ul><li>Optimasi kecepatan &amp; Core Web Vitals</li><li>SEO teknis dasar</li><li>Aksesibilitas (a11y)</li></ul>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-icon"><svg><use href="#i-smartphone"/></svg></div>
+            <span class="service-number">04</span>
+            <h3>Maintenance &amp; Support</h3>
+            <p>Menjaga website tetap sehat, aman, dan up-to-date setelah peluncuran, termasuk perbaikan dan fitur baru.</p>
+            <ul><li>Update &amp; bug fixing</li><li>Monitoring &amp; backup</li><li>Konsultasi teknis</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head section-head-row" data-reveal>
+          <div>
+            <span class="eyebrow"><span class="eyebrow-line"></span> 03 / Proyek</span>
+            <h2 class="section-title">Karya yang pernah <span class="gradient-text">saya bangun.</span></h2>
+          </div>
+          <p class="section-sub">Beberapa proyek pilihan—klik kartunya untuk melihat detailnya.</p>
+        </div>
+
+        <div class="filter-bar" data-reveal role="group" aria-label="Filter proyek">
+          <button class="filter-btn active" data-filter="all">Semua <span>6</span></button>
+          <button class="filter-btn" data-filter="web">Website <span>3</span></button>
+          <button class="filter-btn" data-filter="app">Web App <span>2</span></button>
+          <button class="filter-btn" data-filter="mobile">Mobile <span>1</span></button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card" data-category="web" data-reveal tabindex="0" role="button"
+            data-title="Nusantara Marketplace" data-type="Website E-commerce" data-year="2025" data-role="Frontend Developer"
+            data-desc="Platform belanja online yang menampilkan produk kerajinan lokal Indonesia dengan pengalaman checkout yang simpel."
+            data-detail="Membangun tampilan katalog, keranjang, filter produk, dan halaman checkout yang responsif. Fokus utama pada kecepatan muat dan kemudahan navigasi di perangkat mobile."
+            data-tags="React,Vite,Tailwind,REST API" data-art="art-1" data-initial="NM">
+            <div class="project-visual art-1"><div class="visual-shape"></div><span class="visual-initial">NM</span><span class="visual-index">01</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span>Website E-commerce</span><span>2025</span></div>
+              <h3>Nusantara Marketplace</h3>
+              <p>Platform belanja produk lokal dengan katalog interaktif dan checkout yang mulus.</p>
+              <div class="project-tags"><span>React</span><span>Tailwind</span><span>REST API</span></div>
+              <span class="project-link">Lihat detail <svg><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="app" data-reveal tabindex="0" role="button"
+            data-title="TaskFlow Dashboard" data-type="Web App" data-year="2025" data-role="Fullstack (Frontend focus)"
+            data-desc="Dashboard manajemen tugas tim dengan kanban board, pelacakan progres, dan laporan sederhana."
+            data-detail="Merancang dan mengimplementasikan kanban board drag-and-drop, autentikasi, serta halaman analitik. Mengoptimalkan state management agar interaksi tetap responsif dengan data dalam jumlah besar."
+            data-tags="Next.js,TypeScript,Tailwind,Prisma" data-art="art-2" data-initial="TF">
+            <div class="project-visual art-2"><div class="visual-shape"></div><span class="visual-initial">TF</span><span class="visual-index">02</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span>Web App</span><span>2025</span></div>
+              <h3>TaskFlow Dashboard</h3>
+              <p>Kanban board dan pelacakan progres tim dalam satu dashboard yang clean.</p>
+              <div class="project-tags"><span>Next.js</span><span>TypeScript</span><span>Prisma</span></div>
+              <span class="project-link">Lihat detail <svg><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web" data-reveal tabindex="0" role="button"
+            data-title="Kopi Senja" data-type="Company Profile" data-year="2024" data-role="Web Developer & UI"
+            data-desc="Website brand kopi dengan nuansa hangat, cerita produk, dan katalog yang menggoda."
+            data-detail="Membuat identity web yang hangat lewat tipografi, palet warna, dan animasi scroll yang halus. Menambahkan halaman menu, lokasi toko, serta form pemesanan sederhana."
+            data-tags="HTML,CSS,JavaScript,GSAP" data-art="art-3" data-initial="KS">
+            <div class="project-visual art-3"><div class="visual-shape"></div><span class="visual-initial">KS</span><span class="visual-index">03</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span>Company Profile</span><span>2024</span></div>
+              <h3>Kopi Senja</h3>
+              <p>Website brand kopi bernuansa hangat dengan storytelling yang kuat.</p>
+              <div class="project-tags"><span>HTML</span><span>JavaScript</span><span>GSAP</span></div>
+              <span class="project-link">Lihat detail <svg><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="app" data-reveal tabindex="0" role="button"
+            data-title="Sinau Digital" data-type="E-learning Platform" data-year="2024" data-role="Frontend Developer"
+            data-desc="Platform belajar online dengan kursus, kuis, dan progres belajar yang mudah dipantau."
+            data-detail="Membangun halaman kursus, pemutar materi, kuis interaktif, dan dashboard progres belajar. Membranekan komponen UI agar mudah dipakai untuk materi baru."
+            data-tags="React,Redux,Firebase,SCSS" data-art="art-4" data-initial="SD">
+            <div class="project-visual art-4"><div class="visual-shape"></div><span class="visual-initial">SD</span><span class="visual-index">04</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span>E-learning</span><span>2024</span></div>
+              <h3>Sinau Digital</h3>
+              <p>Belajar online jadi lebih menyenangkan dengan kuis dan progres yang jelas.</p>
+              <div class="project-tags"><span>React</span><span>Firebase</span><span>SCSS</span></div>
+              <span class="project-link">Lihat detail <svg><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web" data-reveal tabindex="0" role="button"
+            data-title="Wonderful Danau Toba" data-type="Travel Guide" data-year="2023" data-role="Web Developer"
+            data-desc="Panduan wisata digital Danau Toba lengkap dengan destinasi, itinerary, dan peta interaktif."
+            data-detail="Menyajikan informasi destinasi wisata dalam format yang mudah dijelajahi, dilengkapi filter kategori, galeri, dan peta lokasi. Dioptimalkan untuk koneksi internet yang terbatas."
+            data-tags="HTML,CSS,JavaScript,Leaflet" data-art="art-5" data-initial="DT">
+            <div class="project-visual art-5"><div class="visual-shape"></div><span class="visual-initial">DT</span><span class="visual-index">05</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span>Travel Guide</span><span>2023</span></div>
+              <h3>Wonderful Danau Toba</h3>
+              <p>Panduan wisata Danau Toba dengan peta interaktif dan itinerary.</p>
+              <div class="project-tags"><span>JavaScript</span><span>Leaflet</span><span>CSS</span></div>
+              <span class="project-link">Lihat detail <svg><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="mobile" data-reveal tabindex="0" role="button"
+            data-title="FinTrack" data-type="Mobile App Concept" data-year="2023" data-role="UI Design & Prototype"
+            data-desc="Konsep aplikasi pencatatan keuangan pribadi dengan grafik dan budget bulanan."
+            data-detail="Merancang alur pencatatan transaksi, kategori budget, dan visualisasi pengeluaran. Membuat prototipe interaktif untuk menguji kemudahan alur pengguna."
+            data-tags="Figma,UI/UX,Prototyping" data-art="art-6" data-initial="FT">
+            <div class="project-visual art-6"><div class="visual-shape"></div><span class="visual-initial">FT</span><span class="visual-index">06</span></div>
+            <div class="project-body">
+              <div class="project-meta"><span>Mobile Concept</span><span>2023</span></div>
+              <h3>FinTrack</h3>
+              <p>Konsep aplikasi keuangan pribadi dengan budget dan grafik yang intuitif.</p>
+              <div class="project-tags"><span>Figma</span><span>UI/UX</span><span>Prototype</span></div>
+              <span class="project-link">Lihat detail <svg><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-cta" data-reveal>
+          <p>Punya ide proyek yang ingin Anda wujudkan?</p>
+          <a href="#contact" class="btn btn-primary">Yuk, kita diskusi <svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-line"></span> 04 / Perjalanan</span>
+          <h2 class="section-title">Pengalaman &amp; <span class="gradient-text">perjalanan belajar.</span></h2>
+          <p class="section-sub">Setiap langkah adalah cerita tentang pertumbuhan, percobaan, dan keberanian untuk terus membuat.</p>
+        </div>
+
+        <div class="timeline" id="timeline">
+          <div class="timeline-item" data-reveal>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-top"><span class="timeline-period">2024 — Sekarang</span><span class="timeline-badge current">Saat ini</span></div>
+              <h3>Frontend Developer — Freelance</h3>
+              <p class="timeline-place">Remote • berbagai klien</p>
+              <p>Membangun website dan web app untuk UMKM serta startup, mulai dari requirement gathering hingga deploy. Fokus pada UI responsif, komponen reusable, dan performa.</p>
+              <div class="timeline-tags"><span>React</span><span>Next.js</span><span>Tailwind</span></div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-reveal>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-top"><span class="timeline-period">2023 — 2024</span></div>
+              <h3>Junior Web Developer — Studio Kreatif</h3>
+              <p class="timeline-place">Riau, Indonesia</p>
+              <p>Berpartisipasi dalam tim pengembangan website klien, menerima review kode, dan belajar praktik kerja tim seperti Git flow dan code review.</p>
+              <div class="timeline-tags"><span>JavaScript</span><span>CSS</span><span>Git</span></div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-reveal>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-top"><span class="timeline-period">2022 — 2023</span></div>
+              <h3>Belajar &amp; Membangun Proyek</h3>
+              <p class="timeline-place">Self-taught journey</p>
+              <p>Mendalami HTML, CSS, dan JavaScript melalui kursus online serta banyak latihan project kecil. Membangun kebiasaan belajar yang konsisten hingga hari ini.</p>
+              <div class="timeline-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" id="testimonials">
+      <div class="container testimonial-wrap">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-line"></span> 05 / Kata Mereka</span>
+          <h2 class="section-title">Kolaborasi yang <span class="gradient-text">menyenangkan.</span></h2>
+        </div>
+
+        <div class="testimonial-slider" data-reveal>
+          <div class="testimonial-card is-active" data-slide="0">
+            <div class="quote-mark">“</div>
+            <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+            <p>Suria sangat teliti dan cepat merespons masukan. Hasil websitenya rapi, responsif, dan tepat sesuai keinginan kami. Proses kerjanya juga menyenangkan!</p>
+            <div class="testimonial-author"><div class="author-avatar">RA</div><div><strong>Rani Amelia</strong><span>Owner · Kopi Senja</span></div></div>
+          </div>
+
+          <div class="testimonial-card" data-slide="1">
+            <div class="quote-mark">“</div>
+            <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+            <p>Kode yang ditulis rapi dan mudah dilanjutkan tim kami. Komunikasinya jelas, deadline selalu dijaga. Recommended banget untuk project frontend.</p>
+            <div class="testimonial-author"><div class="author-avatar">DP</div><div><strong>Diman Pratama</strong><span>Tech Lead · Startup Digital</span></div></div>
+          </div>
+
+          <div class="testimonial-card" data-slide="2">
+            <div class="quote-mark">“</div>
+            <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+            <p>Dia membantu kami menyederhanakan alur website yang tadinya membingungkan. Sekarang pengunjung lebih mudah menemukan informasi yang mereka cari.</p>
+            <div class="testimonial-author"><div class="author-avatar">NS</div><div><strong>Nadia Sari</strong><span>Marketing · Nusantara Marketplace</span></div></div>
+          </div>
+
+          <div class="slider-controls">
+            <button class="slider-btn" id="prevSlide" aria-label="Testimoni sebelumnya"><svg><use href="#i-arrow"/></svg></button>
+            <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Pilih testimoni"></div>
+            <button class="slider-btn" id="nextSlide" aria-label="Testimoni berikutnya"><svg><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-line"></span> 06 / Kontak</span>
+          <h2 class="section-title">Punya ide? <span class="gradient-text">Mari kita bicara.</span></h2>
+          <p class="section-sub">Ceritakan project Anda, saya akan merespon dalam kurang dari 24 jam. Tidak ada komitmen—cukup obrolan awal untuk saling mengenal.</p>
+
+          <div class="contact-list">
+            <div class="contact-item"><span class="contact-icon"><svg><use href="#i-mail"/></svg></span><div><small>Email</small><strong>halo@suriasyaputra.dev</strong></div><button class="copy-btn" data-copy="halo@suriasyaputra.dev" aria-label="Salin alamat email"><svg><use href="#i-layers"/></svg></button></div>
+            <div class="contact-item"><span class="contact-icon"><svg><use href="#i-smartphone"/></svg></span><div><small>WhatsApp</small><strong>+62 812-3456-7890</strong></div></div>
+            <div class="contact-item"><span class="contact-icon"><svg><use href="#i-pin"/></svg></span><div><small>Lokasi</small><strong>Riau, Indonesia</strong></div></div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg><use href="#i-github"/></svg> GitHub</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg> LinkedIn</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg><use href="#i-instagram"/></svg> Instagram</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate data-reveal>
+          <div class="form-row">
+            <div class="form-group"><label for="name">Nama Anda</label><input type="text" id="name" name="name" placeholder="Nama lengkap" required /><small class="error"></small></div>
+            <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="nama@email.com" required /><small class="error"></small></div>
+          </div>
+          <div class="form-group"><label for="subject">Subjek</label><input type="text" id="subject" name="subject" placeholder="Tentang apa kita bisa bantu?" required /><small class="error"></small></div>
+          <div class="form-group"><label for="message">Pesan</label><textarea id="message" name="message" rows="5" placeholder="Ceritakan sedikit tentang project atau ide Anda..." required></textarea><small class="error"></small></div>
+          <button type="submit" class="btn btn-primary btn-full"><svg><use href="#i-send"/></svg> Kirim Pesan</button>
+          <p class="form-note">Dengan mengirim, aplikasi email Anda akan terbuka untuk mengirim pesan ke saya.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#home" class="brand"><span class="brand-mark"><span class="brand-s">S</span></span></a>
+        <p>Dibuat dengan kode, kopi, dan sedikit obsessi pada detail.</p>
+      </div>
+      <div class="footer-nav">
+        <a href="#about">Tentang</a><a href="#services">Layanan</a><a href="#projects">Proyek</a><a href="#contact">Kontak</a>
+      </div>
+      <p class="copyright">© <span id="year"></span> Suria Syaputra Margolang. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Kembali ke atas"><svg><use href="#i-chevron-down"/></svg></a>
+
+  <!-- Project modal -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-overlay" data-close-modal></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" data-close-modal aria-label="Tutup detail"><svg><use href="#i-x"/></svg></button>
+      <div class="modal-visual" id="modalVisual"><span id="modalInitial"></span></div>
+      <div class="modal-content">
+        <div class="modal-meta"><span id="modalType"></span><span id="modalYear"></span></div>
+        <h3 id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDesc"></p>
+        <p class="modal-detail" id="modalDetail"></p>
+        <div class="modal-info"><div><small>Role</small><strong id="modalRole"></strong></div><div><small>Tech Stack</small><strong id="modalTags"></strong></div></div>
+        <a href="#contact" class="btn btn-primary" data-close-modal>Diskusikan proyek serupa <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
