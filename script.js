@@ -311,7 +311,7 @@ form.addEventListener('submit', event => {
     `Halo Suria,\n\nSaya ${data.name} (${data.email}) ingin mendiskusikan hal berikut:\n\n${data.message}\n\n—\nDikirim dari portofolio Anda.`
   );
   showToast('Membuka aplikasi email Anda...');
-  window.location.href = `mailto:halo@suriasyaputra.dev?subject=${subject}&body=${body}`;
+  window.location.href = `mailto:syaputasuria11@gmail.com?subject=${subject}&body=${body}`;
 });
 
 /* ---------- Copy email ---------- */
