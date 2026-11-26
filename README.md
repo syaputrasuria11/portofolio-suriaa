@@ -26,8 +26,8 @@ Lalu kunjungi `http://localhost:8000`.
 
 Semua data saat ini masih **contoh**. Sebelum dipakai, ubah bagian berikut di `index.html`:
 
-1. **Email & WhatsApp** — email `syaputasuria11@gmail.com` (muncul di hero, about, kontak, dan `script.js` pada bagian form `mailto:`); WhatsApp `081376944172` dengan link `https://wa.me/6281376944172`.
-2. **Link sosial** — cari `github.com/`, `linkedin.com/`, dan `instagram.com/`, lalu ganti dengan akun Anda.
+1. **Email & WhatsApp** — email `syaputrasuria@gmail.com` (muncul di hero, about, kontak, dan `script.js` pada bagian form `mailto:`); WhatsApp `081376944172` dengan link `https://wa.me/6281376944172`.
+2. **Link sosial** — GitHub, LinkedIn, dan Instagram `@ww_lung1` (`https://www.instagram.com/ww_lung1`); GitHub dan LinkedIn tinggal diisi akun Anda.
 3. **Foto profil** — `assets/foto-suria.jpg` dipakai di kartu hero (`.photo-img`) dan halaman Tentang (`.about-photo`). Ganti file tersebut dengan foto Anda (tetap beri nama `foto-suria.jpg`). Rasio yang disarankan 4:5 portrait. Kalau memakai nama file lain, update kedua `src` di `index.html`. `assets/foto-suria.svg` tetap disimpan sebagai placeholder cadangan.
 4. **Proyek** — tiap `<article class="project-card">` memiliki atribut `data-title`, `data-type`, `data-year`, `data-role`, `data-desc`, `data-detail`, `data-tags`, dan `data-art`. Edit atribut tersebut untuk mengganti isi modal detail.
 5. **Pengalaman & testimoni** — ubah teks di bagian `#experience` dan `#testimonials`.
