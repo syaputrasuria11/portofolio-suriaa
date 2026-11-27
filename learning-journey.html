@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learning Journey Suria Syaputra Margolang — sertifikat dan perjalanan pembelajaran." />
+  <meta name="theme-color" content="#080a14" />
+  <title>Learning Journey — Suria Syaputra Margolang</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='white'/%3E%3Ctext x='32' y='47' text-anchor='middle' font-family='Arial' font-size='40' font-weight='900' fill='%23070912'%3ES%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Unbounded:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  </svg>
+
+  <div class="page-bg" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="noise"></div>
+  </div>
+
+  <header class="site-header scrolled">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark"><span class="brand-s">S</span></span>
+        <span class="brand-text">Suria Syaputra <span>Margolang</span></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Navigasi utama">
+        <a href="index.html#home" class="nav-link">Beranda</a>
+        <a href="index.html#about" class="nav-link">Tentang</a>
+        <a href="index.html#services" class="nav-link">Layanan</a>
+        <a href="index.html#projects" class="nav-link">Proyek</a>
+        <a href="index.html#experience" class="nav-link">Pengalaman</a>
+        <a href="learning-journey.html" class="nav-link active">Learning Journey</a>
+        <a href="index.html#contact" class="nav-link">Kontak</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="index.html#contact" class="btn btn-primary btn-sm nav-cta">Mari Ngobrol <svg><use href="#i-arrow-up-right"/></svg></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">
+          <svg class="icon-open"><use href="#i-menu"/></svg>
+          <svg class="icon-close"><use href="#i-x"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section learning-page">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow"><span class="eyebrow-line"></span> Sertifikat &amp; Pembelajaran</span>
+        <h1 class="section-title"><span class="gradient-text">Learning Journey</span></h1>
+        <p class="section-sub">Dokumentasi sertifikat, kursus, dan pembelajaran yang pernah saya selesaikan.</p>
+      </div>
+
+      <!--
+        Tambah sertifikat dengan menyalin template di bawah ini ke dalam #certificateGrid:
+
+        <article class="certificate-card" data-reveal>
+          <div class="certificate-thumb">
+            <img src="assets/nama-file-sertifikat.jpg" alt="Sertifikat Nama Kursus" loading="lazy" />
+          </div>
+          <div class="certificate-body">
+            <div class="certificate-top"><span class="certificate-issuer">Nama Penerbit</span><span>2026</span></div>
+            <h2>Judul Sertifikat</h2>
+            <p>Deskripsi singkat sertifikat atau hal yang dipelajari.</p>
+            <div class="certificate-tags"><span>Kategori</span><span>Skill</span></div>
+            <a class="certificate-link" href="assets/nama-file-sertifikat.jpg" target="_blank" rel="noopener noreferrer">Lihat sertifikat <svg><use href="#i-arrow-up-right"/></svg></a>
+          </div>
+        </article>
+      -->
+
+      <div class="certificate-grid" id="certificateGrid">
+        <div class="empty-state">
+          <span class="empty-icon"><svg><use href="#i-arrow-up-right"/></svg></span>
+          <h2>Belum ada sertifikat yang ditambahkan</h2>
+          <p>Kirim daftar sertifikat kamu, atau salin template di komentar HTML di atas, upload file sertifikat ke <code>assets/</code>, dan tambahkan kartu sertifikat di sini.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><a href="index.html" class="brand"><span class="brand-mark"><span class="brand-s">S</span></span></a><p>Dibuat dengan kode, kopi, dan sedikit obsessi pada detail.</p></div>
+      <div class="footer-nav"><a href="index.html#about">Tentang</a><a href="index.html#services">Layanan</a><a href="index.html#projects">Proyek</a><a href="index.html#contact">Kontak</a></div>
+      <p class="copyright">© <span id="year"></span> Suria Syaputra Margolang. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuToggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('nav');
+    if (menuToggle && nav) {
+      menuToggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', String(open));
+        menuToggle.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+      });
+    }
+  </script>
+</body>
+</html>

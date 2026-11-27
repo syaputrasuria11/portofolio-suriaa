@@ -19,6 +19,7 @@ Lalu kunjungi `http://localhost:8000`.
 | `index.html` | Seluruh konten dan struktur halaman |
 | `styles.css` | Desain, layout responsif, dan animasi |
 | `script.js` | Interaksi (typing effect, filter proyek, modal, slider, form, dll.) |
+| `learning-journey.html` | Halaman **Learning Journey** untuk sertifikat dan perjalanan belajar |
 | `assets/foto-suria.svg` | Foto placeholder di hero — ganti dengan foto Anda |
 | `robots.txt` | Konfigurasi dasar untuk mesin pencari saat deploy |
 
@@ -46,7 +47,7 @@ Warna utama ada di variabel CSS paling atas `styles.css`:
 
 ## Deploy
 
-Folder ini bisa langsung diunggah ke GitHub Pages, Netlify, Vercel, atau hosting statis lain. Pastikan file `index.html`, `styles.css`, `script.js`, dan folder `assets/` berada dalam repository. `.nojekyll` sudah disertakan agar GitHub Pages tidak memproses situs dengan Jekyll.
+Folder ini bisa langsung diunggah ke GitHub Pages, Netlify, Vercel, atau hosting statis lain. Pastikan file `index.html`, `learning-journey.html`, `styles.css`, `script.js`, dan folder `assets/` berada dalam repository. `.nojekyll` sudah disertakan agar GitHub Pages tidak memproses situs dengan Jekyll.
 
 ### Publish publik ke GitHub Pages
 
