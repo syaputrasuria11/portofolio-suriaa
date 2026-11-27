@@ -193,8 +193,34 @@ function openModal(card) {
   $('#modalDesc').textContent = card.dataset.desc;
   $('#modalDetail').textContent = card.dataset.detail;
   $('#modalTags').textContent = card.dataset.tags.split(',').join(' · ');
-  $('#modalInitial').textContent = card.dataset.initial;
-  $('#modalVisual').className = `modal-visual ${card.dataset.art}`;
+
+  const modalVisual = $('#modalVisual');
+  const modalInitial = $('#modalInitial');
+  const modalImage = $('#modalImage');
+  const imageSrc = card.dataset.image || '';
+  modalInitial.textContent = card.dataset.initial || '';
+  modalVisual.className = `modal-visual ${card.dataset.art || ''}`;
+  if (imageSrc) {
+    modalImage.src = imageSrc;
+    modalImage.alt = `Screenshot ${card.dataset.title}`;
+    modalImage.hidden = false;
+    modalInitial.hidden = true;
+  } else {
+    modalImage.hidden = true;
+    modalImage.removeAttribute('src');
+    modalImage.alt = '';
+    modalInitial.hidden = false;
+  }
+
+  const modalProjectLink = $('#modalProjectLink');
+  const projectUrl = card.dataset.url || '';
+  if (projectUrl) {
+    modalProjectLink.href = projectUrl;
+    modalProjectLink.hidden = false;
+  } else {
+    modalProjectLink.hidden = true;
+    modalProjectLink.removeAttribute('href');
+  }
 
   modal.hidden = false;
   document.body.classList.add('modal-open');

@@ -281,8 +281,8 @@
         </div>
 
         <div class="filter-bar" data-reveal role="group" aria-label="Filter proyek">
-          <button class="filter-btn active" data-filter="all">Semua <span>6</span></button>
-          <button class="filter-btn" data-filter="web">Website <span>3</span></button>
+          <button class="filter-btn active" data-filter="all">Semua <span>7</span></button>
+          <button class="filter-btn" data-filter="web">Website <span>4</span></button>
           <button class="filter-btn" data-filter="app">Web App <span>2</span></button>
           <button class="filter-btn" data-filter="mobile">Mobile <span>1</span></button>
         </div>
@@ -374,6 +374,27 @@
               <h3>FinTrack</h3>
               <p>Konsep aplikasi keuangan pribadi dengan budget dan grafik yang intuitif.</p>
               <div class="project-tags"><span>Figma</span><span>UI/UX</span><span>Prototype</span></div>
+              <span class="project-link">Lihat detail <svg><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web" data-reveal tabindex="0" role="button"
+            data-title="Caffe Margo" data-type="Website" data-year="2026" data-role="UI Designer & Front-End Developer"
+            data-desc="Website kedai kopi minimalis dengan menu lengkap, jam buka, dan informasi lokasi."
+            data-detail="Landing page responsif untuk kedai kopi di Ciledug, berisi seksi Tentang, Menu (kopi, kue, dessert, makanan) dengan filter kategori dan harga, serta Kunjungi Kami. Nuansa krem dan cokelat dengan tampilan bersih dan tenang."
+            data-tags="HTML,CSS,JavaScript,Responsive Design,GitHub Pages"
+            data-art="art-7" data-initial="CM"
+            data-image="assets/caffe-margo-hero.png"
+            data-url="https://syaputrasuria11.github.io/caffemargo/">
+            <div class="project-visual art-7 project-screenshot">
+              <img src="assets/caffe-margo-hero.png" alt="Screenshot halaman utama Caffe Margo" loading="lazy" />
+              <span class="visual-index">07</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Website</span><span>2026</span></div>
+              <h3>Caffe Margo</h3>
+              <p>Website kedai kopi minimalis dengan menu lengkap, jam buka, dan informasi lokasi.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive</span><span>GitHub Pages</span></div>
               <span class="project-link">Lihat detail <svg><use href="#i-arrow-up-right"/></svg></span>
             </div>
           </article>
@@ -523,14 +544,17 @@
     <div class="modal-overlay" data-close-modal></div>
     <div class="modal-panel" role="document">
       <button class="modal-close" data-close-modal aria-label="Tutup detail"><svg><use href="#i-x"/></svg></button>
-      <div class="modal-visual" id="modalVisual"><span id="modalInitial"></span></div>
+      <div class="modal-visual" id="modalVisual"><span id="modalInitial"></span><img id="modalImage" alt="" hidden /></div>
       <div class="modal-content">
         <div class="modal-meta"><span id="modalType"></span><span id="modalYear"></span></div>
         <h3 id="modalTitle"></h3>
         <p class="modal-desc" id="modalDesc"></p>
         <p class="modal-detail" id="modalDetail"></p>
         <div class="modal-info"><div><small>Role</small><strong id="modalRole"></strong></div><div><small>Tech Stack</small><strong id="modalTags"></strong></div></div>
-        <a href="#contact" class="btn btn-primary" data-close-modal>Diskusikan proyek serupa <svg><use href="#i-arrow"/></svg></a>
+        <div class="modal-actions">
+          <a href="#contact" class="btn btn-primary" data-close-modal>Diskusikan proyek serupa <svg><use href="#i-arrow"/></svg></a>
+          <a id="modalProjectLink" class="btn btn-ghost" target="_blank" rel="noopener noreferrer" hidden>Buka proyek <svg><use href="#i-arrow-up-right"/></svg></a>
+        </div>
       </div>
     </div>
   </div>
